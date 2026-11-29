@@ -27,27 +27,28 @@ Ensure that your code adheres to the existing style in the sample to which you a
 
 ## Supported languages table
 
-| **ISO 639-1 Code** | **Name**         | **Default** | **Credits**                                        |
-|--------------------|------------------|:-----------:|----------------------------------------------------|
-| AR                 | Arabic           |             | [Mohamed Helmy](https://github.com/mohamed-helmy)  |
-| CS                 | Czech            |             | [Martin Macko](https://github.com/LinkedList)      |
-| DA                 | Danish           |             | [soelling](https://github.com/soelling)            |
-| DE                 | German           |             | [Christoph Kührer](https://github.com/christxph)   |
-| EN                 | English          |      Y      |                                                    |
-| ES                 | Spanish          |             |                                                    |
-| EU                 | Basque           |             | [Sendoa Portuondo](https://github.com/sportuondo)  |
-| FA                 | Farsi            |             | [Amir Hossein Ghasemi](https://github.com/amirghm) |
-| FIL                | Filipino         |             | [Makoto Yamazaki](https://github.com/zaki50)       |
-| FR                 | French           |             | [Olivier Perez](https://github.com/olivierperez)   |
-| HI                 | Hindi            |             | [qsyogesh](https://github.com/qsyogesh)            |
-| HU                 | Hungarian        |             | [Sándor Uszkai](https://github.com/uszkaisandor)   |
-| IN                 | Indonesian       |             | [Irsal Shabirin](https://github.com/irsalshabirin) |
-| IT                 | Italian          |             | [Matteo Diblas](https://github.com/alex3025)       |
-| JA                 | Japanese         |             | [Makoto Yamazaki](https://github.com/zaki50), [MOCHIZUKI Kanon](https://github.com/mika-f)       |
-| KO                 | Korean           |             | [Makoto Yamazaki](https://github.com/zaki50)       |
-| NL                 | Dutch; Flemish   |             | [Pieter De Clercq](https://github.com/thepieterdc) |
-| PL                 | Polish           |             | [John McKean](https://github.com/johnpaulmckean)   |
-| PT                 | Portuguese       |             |                                                    |
-| TR                 | Turkish          |             | [Kadir Caner](https://github.com/kadircanerergun)  |
-| ZH                 | Chinese          |             | [Yuanuo](https://github.com/Yuanuo)                |
-| ZH-TW              | Chinese (Taiwan) |             | [Yuanuo](https://github.com/Yuanuo)                |
+| **ISO 639-1 Code** | **Name**         | **Default** | **Credits**                                                                                |
+|--------------------|------------------|:-----------:|--------------------------------------------------------------------------------------------|
+| AR                 | Arabic           |             | [Mohamed Helmy](https://github.com/mohamed-helmy)                                          |
+| CS                 | Czech            |             | [Martin Macko](https://github.com/LinkedList)                                              |
+| DA                 | Danish           |             | [soelling](https://github.com/soelling)                                                    |
+| DE                 | German           |             | [Christoph Kührer](https://github.com/christxph)                                           |
+| EN                 | English          |      Y      |                                                                                            |
+| ES                 | Spanish          |             |                                                                                            |
+| EU                 | Basque           |             | [Sendoa Portuondo](https://github.com/sportuondo)                                          |
+| FA                 | Farsi            |             | [Amir Hossein Ghasemi](https://github.com/amirghm)                                         |
+| FIL                | Filipino         |             | [Makoto Yamazaki](https://github.com/zaki50)                                               |
+| FR                 | French           |             | [Olivier Perez](https://github.com/olivierperez)                                           |
+| HI                 | Hindi            |             | [qsyogesh](https://github.com/qsyogesh)                                                    |
+| HU                 | Hungarian        |             | [Sándor Uszkai](https://github.com/uszkaisandor)                                           |
+| IN                 | Indonesian       |             | [Irsal Shabirin](https://github.com/irsalshabirin)                                         |
+| IT                 | Italian          |             | [Matteo Diblas](https://github.com/alex3025)                                               |
+| JA                 | Japanese         |             | [Makoto Yamazaki](https://github.com/zaki50), [MOCHIZUKI Kanon](https://github.com/mika-f) |
+| KO                 | Korean           |             | [Makoto Yamazaki](https://github.com/zaki50)                                               |
+| NL                 | Dutch; Flemish   |             | [Pieter De Clercq](https://github.com/thepieterdc)                                         |
+| PL                 | Polish           |             | [John McKean](https://github.com/johnpaulmckean)                                           |
+| PT                 | Portuguese       |             |                                                                                            |
+| SK                 | Slovak           |             | [Maroš Jendrej](https://github.com/maros136)                                               |
+| TR                 | Turkish          |             | [Kadir Caner](https://github.com/kadircanerergun)                                          |
+| ZH                 | Chinese          |             | [Yuanuo](https://github.com/Yuanuo)                                                        |
+| ZH-TW              | Chinese (Taiwan) |             | [Yuanuo](https://github.com/Yuanuo)                                                        |

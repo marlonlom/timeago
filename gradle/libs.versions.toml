@@ -1,17 +1,17 @@
 [versions]
-agp = "9.5.2"
+agp = "9.5.3"
 dokka = "2.3.0"
 kotlin = "2.4.21"
-spotless = "8.11.0"
+spotless = "8.12.0"
 
 [libraries]
 # implementation
 androidx-activity-compose = "androidx.activity:activity-compose:1.13.0"
-androidx-lifecycle-runtime-ktx = "androidx.lifecycle:lifecycle-runtime-ktx:2.11.0"
+androidx-lifecycle-runtime-ktx = "androidx.lifecycle:lifecycle-runtime-ktx:2.11.1"
 androidx-core-ktx = "androidx.core:core-ktx:1.19.1"
 
 # implementation: androidx.compose:compose-bom
-androidx-compose-bom = "androidx.compose:compose-bom:2026.09.00"
+androidx-compose-bom = "androidx.compose:compose-bom:2026.11.01"
 androidx-ui = { module = "androidx.compose.ui:ui" }
 androidx-ui-graphics = { module = "androidx.compose.ui:ui-graphics" }
 androidx-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
