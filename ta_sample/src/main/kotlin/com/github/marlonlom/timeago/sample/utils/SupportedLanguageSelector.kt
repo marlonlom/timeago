@@ -35,7 +35,7 @@ object SupportedLanguageSelector {
     "en" to "English",
     "es" to "Spanish",
     "eu" to "Basque",
-    "fa" to "Farsi",
+    "fa" to "Persian",
     "fil" to "Filipino",
     "fr" to "French",
     "hi" to "Hindi",
@@ -47,9 +47,10 @@ object SupportedLanguageSelector {
     "nl" to "Dutch",
     "pl" to "Polish",
     "pt" to "Portuguese",
+    "sk" to "Slovak",
     "tr" to "Turkish",
     "zh" to "Chinese",
-    "zh-TW" to "Chinese/Taiwan",
+    "zh_TW" to "Traditional Chinese",
   )
 
   /** Available supported languages text. */

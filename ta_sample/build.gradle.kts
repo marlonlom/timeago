@@ -26,6 +26,7 @@ plugins {
 android {
   namespace = "com.github.marlonlom.timeago.sample"
   compileSdk = 37
+  compileSdkMinor = 2
 
   defaultConfig {
     applicationId = "com.github.marlonlom.timeago.sample"
@@ -92,7 +93,6 @@ dependencies {
 
   androidTestImplementation(libs.androidx.test.ext.junit)
   androidTestImplementation(libs.espresso.core)
-  androidTestImplementation(platform(libs.androidx.compose.bom))
   androidTestImplementation(libs.androidx.ui.test.junit4)
 
   debugImplementation(libs.androidx.ui.tooling)
