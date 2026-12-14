@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-dokka = "2.3.0"
+dokka = "2.3.1"
 kotlin = "2.4.21"
 spotless = "8.12.0"
 
