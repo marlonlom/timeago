@@ -44,7 +44,7 @@ import java.util.*
  *
  *
  * @author marlonlom
- * @version 4.3.0
+ * @version 4.3.1
  * @since 1.0.0
  */
 class TimeAgoMessages private constructor() {
