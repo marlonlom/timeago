@@ -30,7 +30,7 @@ import org.junit.runners.Suite
  * Unit tests suite class for TimeAgo usage.
  *
  * @author marlonlom
- * @version 4.3.0
+ * @version 4.3.1
  * @since 4.1.0
  */
 @RunWith(Suite::class)
